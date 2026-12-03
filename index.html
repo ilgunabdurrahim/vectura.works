@@ -3,71 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vectura Works</title>
-<meta name="description" content="Vectura Works — Kozmik ve Parsecs. Independent studio behind Kozmik and Parsecs.">
-<meta name="theme-color" content="#0b0f16">
+<title>Vectura Works — Kozmik ve Parsecs</title>
+<meta name="description" content="Ay takvimi Kozmik ve sıra tabanlı uzay stratejisi Parsecs. Vectura Works bağımsız oyun ve uygulama stüdyosu.">
+<meta name="theme-color" content="#0c1018">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root { --bg:#0b0f16; --card:#141a24; --line:#232c3a; --text:#efe6d2; --muted:#a39a88; --gold:#e3a83a; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:56px 16px 40px; }
-  .logo { display:block; width:240px; max-width:70%; height:auto; image-rendering:pixelated; }
-  .lead { color:var(--muted); margin:18px 0 40px; }
-  .lead span { display:block; }
-  .games { display:grid; gap:16px; }
-  .game { display:flex; gap:18px; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
-  .game img { width:84px; height:84px; border-radius:20px; flex:none; }
-  h2 { margin:0 0 4px; font-size:20px; }
-  .game p { margin:0 0 10px; color:var(--muted); font-size:15px; }
-  .links { display:flex; flex-wrap:wrap; gap:8px 16px; font-size:15px; }
-  a { color:var(--gold); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  footer { margin-top:44px; color:var(--muted); font-size:14px; }
-  @media (max-width:480px) { .game img { width:64px; height:64px; border-radius:16px; } }
-</style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-<main>
-  <img class="logo" src="/assets/vectura.png" width="360" height="120" alt="Vectura Works">
-  <p class="lead">
-    <span>Bağımsız uygulamalar ve oyunlar.</span>
-    <span lang="en">Independent apps and games.</span>
-  </p>
-
-  <section class="games">
-    <article class="game">
-      <img src="/kozmik/icon.png" width="256" height="256" alt="">
-      <div>
-        <h2>Kozmik</h2>
-        <p>Ay evrelerine göre kişisel bakım ve günlük plan. · <span lang="en">A Moon calendar for personal care and daily planning.</span></p>
-        <div class="links">
-          <a href="https://apps.apple.com/app/id6831524679">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.vectura.kozmik">Google Play</a>
-          <a href="/kozmik/">Web</a>
-          <a href="/kozmik/privacy/">Gizlilik / Privacy</a>
-        </div>
+<body class="home-page">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-content">
+    <a class="brand" href="/" aria-current="page"><img src="/assets/vectura.png" width="360" height="120" alt="Vectura Works"></a>
+    <nav class="site-nav" aria-label="Ana menü"><a href="/kozmik/">Kozmik</a><a href="/parsecs/">Parsecs</a></nav>
+  </div>
+</header>
+<main id="icerik">
+  <section class="home-intro wrap" aria-labelledby="baslik">
+    <p class="eyebrow">Bağımsız oyun ve uygulama stüdyosu</p>
+    <h1 id="baslik">Bir Ay takvimi.<br><span>Bir uzay stratejisi.</span></h1>
+    <p lang="en">Independent apps and games from Vectura Works.</p>
+  </section>
+  <section class="projects wrap" aria-label="Uygulamalar">
+    <article class="project project-kozmik">
+      <a class="project-media moon-media" href="/kozmik/" aria-label="Kozmik’i keşfet">
+        <img src="/assets/kozmik-bugun.webp" width="760" height="1393" alt="">
+        <img src="/assets/kozmik-gunbul.webp" width="690" height="1365" alt="">
+      </a>
+      <div class="project-content">
+        <div class="project-title"><img src="/kozmik/icon.png" width="256" height="256" alt=""><h2>Kozmik</h2></div>
+        <p>Ay evrelerini takip et, günün önerilerine göz at ve yapmak istediklerin için uygun zamanı bul.</p>
+        <div class="actions"><a class="primary" href="/kozmik/">Kozmik’i keşfet</a><a class="secondary" href="https://apps.apple.com/app/id6831524679">App Store</a><a class="secondary" href="https://play.google.com/store/apps/details?id=com.vectura.kozmik">Google Play</a></div>
+        <div class="minor-links"><a href="/kozmik/privacy/">Gizlilik / Privacy</a></div>
       </div>
     </article>
-    <article class="game">
-      <img src="/assets/parsecs.png" width="256" height="256" alt="">
-      <div>
-        <h2>Parsecs</h2>
-        <p>Derin uzayda sıra tabanlı strateji. · <span lang="en">Turn-based space strategy.</span></p>
-        <div class="links">
-          <a href="https://apps.apple.com/app/id6821830937">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.parsecs.oyun">Google Play</a>
-          <a href="https://ilgunabdurrahim.github.io/parsecs-gizlilik/">Gizlilik / Privacy</a>
-        </div>
+    <article class="project project-parsecs">
+      <a class="project-media" href="/parsecs/" aria-label="Parsecs’i keşfet"><img class="space-cover" src="/assets/parsecs-galaksi.webp" width="1500" height="844" alt=""></a>
+      <div class="project-content">
+        <div class="project-title"><img src="/assets/parsecs.png" width="256" height="256" alt=""><h2>Parsecs</h2></div>
+        <p>Galaksiyi keşfet, rakip önderlerle pazarlık yap ve filonu sıra tabanlı uzay savaşlarında yönet.</p>
+        <div class="actions"><a class="primary" href="/parsecs/">Parsecs’i keşfet</a><a class="secondary" href="https://apps.apple.com/app/id6821830937">App Store</a><a class="secondary" href="https://play.google.com/store/apps/details?id=com.parsecs.oyun">Google Play</a></div>
+        <div class="minor-links"><a href="https://ilgunabdurrahim.github.io/parsecs-gizlilik/">Gizlilik / Privacy</a></div>
       </div>
     </article>
   </section>
-
-  <footer>
-    İletişim / Contact: <a href="mailto:ilgun.abdurrahim@gmail.com">ilgun.abdurrahim@gmail.com</a><br>
-    © 2026 Vectura Works
-  </footer>
 </main>
+<footer class="site-footer"><div class="wrap footer-content"><p>© 2026 Vectura Works</p><p>İletişim / Contact <a href="mailto:ilgun.abdurrahim@gmail.com">ilgun.abdurrahim@gmail.com</a></p></div></footer>
 </body>
 </html>

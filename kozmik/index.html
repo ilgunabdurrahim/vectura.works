@@ -3,51 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kozmik — Destek / Support</title>
-<meta name="description" content="Kozmik: Ay Takvimi destek sayfası. Support for Kozmik: Moon Calendar.">
+<title>Kozmik — Ay Takvimi ve Destek | Vectura Works</title>
+<meta name="description" content="Kozmik ile Ay’ın evrelerini takip et, günlük önerileri gör ve Gün Bul ile planını yap. Kozmik: Ay Takvimi destek sayfası.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b0f16">
+<meta name="theme-color" content="#f7f3ee">
 <link rel="icon" href="/favicon.png">
-<style>
-  :root { --bg:#0b0f16; --card:#141a24; --line:#232c3a; --text:#efe6d2; --muted:#a39a88; --gold:#e3a83a; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:56px 16px 40px; }
-  a { color:var(--gold); text-decoration:none; } a:hover { text-decoration:underline; }
-  .app { display:flex; gap:18px; align-items:center; margin-bottom:28px; }
-  .app img { width:84px; height:84px; border-radius:20px; }
-  h1 { margin:0; font-size:26px; } .muted { color:var(--muted); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; margin-bottom:16px; }
-  h2 { font-size:18px; margin:0 0 6px; }
-  ul { margin:6px 0 0; padding-left:20px; }
-</style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<main>
-  <div class="app">
-    <img src="/kozmik/icon.png" width="256" height="256" alt="">
-    <div>
-      <h1>Kozmik: Ay Takvimi</h1>
-      <div class="muted" lang="en">Kozmik: Moon Calendar</div>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-content">
+    <a class="brand" href="/"><img src="/assets/vectura.png" width="360" height="120" alt="Vectura Works"></a>
+    <nav class="site-nav" aria-label="Ana menü"><a href="/kozmik/" aria-current="page">Kozmik</a><a href="/parsecs/">Parsecs</a></nav>
+  </div>
+</header>
+<main id="icerik" class="light-section">
+  <section class="product-hero kozmik-hero">
+    <div class="wrap hero-inner">
+      <div>
+        <img class="hero-app-icon" src="/kozmik/icon.png" width="256" height="256" alt="">
+        <p class="eyebrow" lang="en">Moon Calendar</p>
+        <h1>Kozmik<span>Ay Takvimi</span></h1>
+        <p class="hero-lead">Ay’ın evrelerini ve burcunu takip et. Ev işlerinden kişisel bakıma, yapmak istediklerini kendi ritminde planla.</p>
+        <div class="actions"><a class="primary" href="https://apps.apple.com/app/id6831524679">App Store</a><a class="secondary" href="https://play.google.com/store/apps/details?id=com.vectura.kozmik">Google Play</a><a class="secondary" href="#destek">Destek</a></div>
+      </div>
+      <div class="phones">
+        <img src="/assets/kozmik-bugun.webp" width="760" height="1393" alt="Kozmik’in Ay evresi ve günlük öneriler ekranı">
+        <img src="/assets/kozmik-gunbul.webp" width="690" height="1365" alt="Kozmik’in Gün Bul ekranında Temizlik takvimi">
+      </div>
     </div>
-  </div>
-
-  <div class="card">
-    <h2>Destek · <span lang="en">Support</span></h2>
-    <p>Soru, öneri ve satın alma konuları için: · <span lang="en">Questions, feedback and purchase help:</span><br>
-    <a href="mailto:ilgun.abdurrahim@gmail.com">ilgun.abdurrahim@gmail.com</a></p>
-    <ul>
-      <li>Satın alımları geri yüklemek için: Ayarlar → Satın Alımları Geri Yükle. · <span lang="en">To restore purchases: Settings → Restore Purchases.</span></li>
-      <li>Aboneliği iptal etmek için App Store veya Google Play abonelik ayarlarını kullan. · <span lang="en">To cancel, use your App Store or Google Play subscription settings.</span></li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <a href="/kozmik/privacy/">Gizlilik Politikası / Privacy Policy</a><br>
-    <a href="/kozmik/terms/">Kullanım Koşulları / Terms of Use</a>
-  </div>
-
-  <p class="muted">© 2026 <a href="/">Vectura Works</a></p>
+  </section>
+  <section class="wrap feature-section" aria-labelledby="kozmik-ozellikler">
+    <h2 id="kozmik-ozellikler">Bugüne bak. İlerisini planla.</h2>
+    <div class="features">
+      <article class="feature"><h3>Bugünün Önerileri</h3><p>Ay evresini, Ay burcunu ve o gün öne çıkan aktiviteleri bir arada gör.</p></article>
+      <article class="feature"><h3>Gün Bul</h3><p>Temizlik, saç kesimi veya bahçe işi gibi bir aktivite seç. Önerilen gün ve saatlere bak.</p></article>
+      <article class="feature"><h3>Planım</h3><p>Seçtiğin aktiviteleri planına ekle. Gün geldiğinde hatırlamak için telefon takvimini kullan.</p></article>
+    </div>
+    <p class="tradition-note">Öneriler Ay takvimi geleneğine dayanır ve ilham amaçlıdır.</p>
+  </section>
+  <section id="destek" class="support">
+    <div class="wrap">
+      <h2>Destek · <span lang="en">Support</span></h2>
+      <p>Soru, öneri veya satın alma yardımı için <a href="mailto:ilgun.abdurrahim@gmail.com">ilgun.abdurrahim@gmail.com</a> adresine yazabilirsin.</p>
+      <ul>
+        <li>Satın alımları geri yüklemek için Kozmik’te Ayarlar bölümünden Satın Alımları Geri Yükle’yi seç.</li>
+        <li>Aboneliği iptal etmek için App Store veya Google Play abonelik ayarlarını kullan.</li>
+      </ul>
+      <p lang="en">For questions or purchase help, email us. Restore purchases in Kozmik Settings or manage your subscription in the store where you purchased it.</p>
+      <div class="minor-links"><a href="/kozmik/privacy/">Gizlilik Politikası / Privacy Policy</a><a href="/kozmik/terms/">Kullanım Koşulları / Terms of Use</a></div>
+    </div>
+  </section>
 </main>
+<footer class="site-footer"><div class="wrap footer-content"><p>© 2026 <a href="/">Vectura Works</a></p></div></footer>
 </body>
 </html>
